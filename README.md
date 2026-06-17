@@ -1,4 +1,4 @@
-# 同事版 Mark 小工具
+# Mark 发布助手
 
 这是给同事单独使用的 GitHub Pages 静态版。
 
@@ -63,7 +63,7 @@ PID 只填商品链接最后的数字，网页会自动拼成 TikTok 商品链�
 
 ## 隔离说明
 
-同事版使用独立的 localStorage 前缀：
+本工具使用独立的 localStorage 前缀：
 
 ```js
 coworker_tools_google_sheet_v1_
